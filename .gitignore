@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hyperledger Fabric - Generated Artifacts
+# We ignore these because rebuild-network.sh regenerates them
+fabric-samples/test-network/organizations/
+fabric-samples/test-network/channel-artifacts/
+fabric-samples/test-network/*.tar.gz
+fabric-samples/test-network/log.txt
+fabric-samples/test-network/docker-compose-*.yaml
+
+# Chaincode
+*.tar.gz
+smart-parking-chaincode/parking-contract/node_modules/
+smart-parking-chaincode/charging-contract/node_modules/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

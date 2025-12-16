@@ -1,0 +1,17 @@
+{
+  "name": "charging-contract",
+  "version": "1.0.0",
+  "description": "EV Charging Station Contract",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18",
+    "npm": ">=8"
+  },
+  "scripts": {
+    "start": "fabric-chaincode-node start"
+  },
+  "dependencies": {
+    "fabric-contract-api": "^2.5.0",
+    "fabric-shim": "^2.5.0"
+  }
+}
